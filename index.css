@@ -29,7 +29,7 @@ body{
     }
     body{
     width: 100%;
-    max-width: 100%;
+    max-width: 480px;
     overflow-x: hidden;
   }
   }
@@ -88,8 +88,8 @@ nav button{
 }
 @media screen and (max-width:480px){
   nav{
-    width: 100%;
-    max-width: 100%;
+    width: 480px;
+    max-width: 480px;
     height: 150px;
   }
   .heph{
@@ -100,16 +100,15 @@ nav button{
     margin-top: -80px;
   }
   .about{
-    margin-left: -540px;
+    width:480px;
     display: flex;
-    font-size: 20px;
-    width: 100%;
+    margin-left:-540px;
   }
   .about a{
-    font-size: 20px;
+    font-size: 18px;
   }
   nav button{
-    margin-left: -530px;
+    margin-left:-580px;
     margin-top: 90px;
   }
 } 
@@ -128,7 +127,7 @@ nav button{
   width: 100%;
   max-width: 100%;
   height: 700px;
-  background-image:linear-gradient(to right, rgba(76,29,149,0.65)),url(../image/WhatsApp\ Image\ 2026-11-28\ at\ 18.42.28.jpeg);
+  background-image:linear-gradient(to right, rgba(76,29,149,0.65)),url(./image/WhatsApp\ Image\ 2026-11-28\ at\ 18.42.28.jpeg);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -229,41 +228,51 @@ nav button{
 @media screen and (max-width:480px){
   #section{
     width: 100%;
-    max-width: 100%;
+    max-width: 480px;
     height: 850px;
     display: block;
     flex-direction: column;
     padding-left: 20px;
   }
   .solution{
-    max-width: 400px;
+    max-width: 480px;
     height: 500px;
   }
   .solution h1{
     margin-top: -80px;
-    font-size: 35px;
+    font-size: 27px;
+    width: 300px;
   }
   .solution p{
     font-size: 20px;
+    width: 360px;
   }
   .quote{
-    margin-left: 20px;
+    margin-left: 5px;
   }
   .request{
     margin-top: -150px;
     height: 440px;
+    width: 350px;
   }
   .request h2{
     margin-top: -20px;
   }
   .request input{
     margin-top: -7px;
+    margin-left: -35px;
   }
   .request select{
     margin-top: -5px;
+    margin-left: -35px;
   }
   .request textarea{
     margin-top: -5px;
+    margin-left: -35px;
+  }
+  .request button{
+    width: 250px;
+    margin-top: 5px;
   }
 }
 @media (min-width:481px) and (max-width:1024px){
@@ -339,7 +348,7 @@ nav button{
   #article{
     width: 100%;
     height: 1200px;
-    max-width: 100%;
+    max-width: 480px;
     padding-left: 60px;
   }
   .improve{
@@ -347,6 +356,7 @@ nav button{
     flex-direction: column;
     gap: 10px;
     margin-top: -80px;
+    margin-left: -25px;
   }
   .renovate{
     width: 350px;
@@ -412,21 +422,27 @@ footer{
 @media screen and (max-width:480px){
   footer{
     width: 100%;
-    max-width: 100%;
+    height: auto;
+    max-width: 480px;
   }
   .copy span{
-    font-size: 20px;
+    font-size: 18px;
+  }
+  .copy b{
+    padding-left: 35px;
   }
   .back-top{
-    margin-left: -300px;
+    margin-left:-280px;
     margin-top: 10px;
-    width: 120px;
+    margin-bottom: 10px;
+    width: 180px;
+    height: 50px;
   }
   .back-top a{
     font-size: 13px;
   }
   #reach{
-    margin-left: -280px;
+    margin-left: -230px;
     font-size: 16px;
   }
 }
@@ -453,13 +469,21 @@ footer{
   width: 100%;
   max-width: 100%;
   height: auto;
-  background-image: linear-gradient(to right, rgba(190, 178, 178, 0.4)), url(../image/WhatsApp\ Image\ 2026-11-28\ at\ 18.41.17.jpeg);
+  background-image: linear-gradient(to right, rgba(190, 178, 178, 0.4)), url(./image/WhatsApp\ Image\ 2026-11-28\ at\ 18.41.17.jpeg);
   background-repeat: no-repeat;
   background-size:contain;
   background-position: center;
   background-clip: border-box;
   position: relative;
   background-attachment: fixed;
+}
+@media screen and (max-width:480px){
+  #about-page{
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    box-sizing: border-box;
+  }
 }
 .behave{
   margin-top: -20px;
@@ -483,8 +507,8 @@ footer{
 }
 @media screen and (max-width:480px){
   .details p{
-    margin-left: 30px;
-    width: 400px;
+    margin-left:30px;
+    width: 350px;
     font-size: 18px;
   }
 }
@@ -521,7 +545,7 @@ footer{
 @media screen and (max-width:480px){
   .remove{
     margin-left: -80px;
-    width: 400px;
+    width: 350px;
     height: 300px;
     padding-left: 10px;
   }
@@ -544,7 +568,8 @@ footer{
 }
 @media screen and (max-width:480px){
   .basic{
-    margin-left:0px;
+    margin-left:-40px;
+    width: 350px;
     font-size: 20px;
   }
 }
@@ -589,7 +614,7 @@ footer{
 @media screen and (max-width:480px){
   .level{
     grid-template-columns: repeat(1,1fr);
-    margin-left: -150px;
+    margin-left:-180px;
     gap: 10px;
   }
 }
@@ -638,11 +663,14 @@ footer{
   padding-left: 500px;
 }
 @media screen and (max-width:480px){
+  .wall-button{
+    margin-left: 20px;
+  }
   .copy{
-    margin-left: -50px;
+    margin-left: -30px;
   }
   .reaches b{
-    margin-left: -450px;
+    margin-left: -470px;
   }
 }
 @media  (min-width:481px) and (max-width:1024px) {
@@ -655,7 +683,7 @@ footer{
   width: 100%;
   max-width: 100%;
   height: auto;
-  background-image: linear-gradient(to right, rgba(190, 178, 178, 0.2)), url(../image/WhatsApp\ Image\ 2026-11-26\ at\ 19.20.27.jpeg);
+  background-image: linear-gradient(to right, rgba(190, 178, 178, 0.2)), url(./image/WhatsApp\ Image\ 2026-11-26\ at\ 19.20.27.jpeg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -704,6 +732,11 @@ footer{
   background-color: gray;
 }
 @media screen and (max-width:480px){
+  #pave-html{
+    width: 100%;
+    max-width: 480px;
+    box-sizing: border-box;
+  }
   .click{
     margin-left: 150px;
   }
@@ -746,8 +779,8 @@ footer{
 @media screen and (max-width:480px){
   .interlock{
     margin-left: 20px;
-    width: 400px;
-    height: 350px;
+    width: 360px;
+    height: 390px;
   }
   .interlock h2{
     font-size: 20px;
@@ -798,7 +831,7 @@ footer{
 }
 @media screen and (max-width:480px){
   .bedding-sand{
-    margin-left: 80px;
+    margin-left: 60px;
     grid-template-columns: repeat(1,1fr);
     margin-top: 50px;
   }
@@ -835,11 +868,11 @@ footer{
 }
 @media screen and (max-width:480px){
   .ment-button{
-    padding-left: 60px;
+    padding-left: 0px;
   }
 }
 @media  (min-width:481px) and (max-width:1024px) {
   .ment-button{
-    padding-left: 0px;
+    padding-left:30px;
   }
   }
